@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Forever With My Beeehh ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: "Comic Sans MS", cursive;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  text-align: center;
+  color: white;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.year {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  margin: 10px;
+  background: white;
+  color: #ff4b6e;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4b6e;
+  color: white;
+}
+
+#response {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+.heart {
+  position: fixed;
+  color: #ff1493;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+video {
+  width: 320px;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+.gif {
+  width: 180px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Our Love Story 💖</h1>
+
+<!-- YEARS -->
+<div class="year">2019 - The First Spark ✨</div>
+<div class="year">2020 - Growing Together 🌸</div>
+<div class="year">2021 - Stronger Than Ever 💪</div>
+<div class="year">2022 - Laughs & Memories 😜</div>
+<div class="year">2023 - Finally We Met 💭</div>
+<div class="year">2024 - Kalyaanoooow 💍</div>
+<div class="year">2025 - Living Together 💕</div>
+<div class="year">2026 - Forever Begins With Our Little Kicks ❤️</div>
+
+<!-- YOUR VIDEO -->
+<video controls autoplay loop>
+  <source src="Love.mp4" type="video/mp4">
+</video>
+
+<!-- Cute Romantic GIF -->
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" class="gif">
+
+<h3>Ready to go one more year with me? 💞</h3>
+
+<button onclick="showNo()">No 💍</button>
+<button onclick="showAlways()">ALWAYS 😍</button>
+
+<div id="response"></div>
+
+</div>
+
+<script>
+
+function createFloatingHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+  heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createFloatingHeart, 400);
+
+function showNo() {
+  document.getElementById("response").innerHTML =
+  "😌 Better luck next time... <br> You are going to be with me forever 💕💖";
+}
+
+function showAlways() {
+  document.getElementById("response").innerHTML =
+  "✨ Always Love You Beeehh ❤️✨";
+}
+
+</script>
+
+</body>
+</html>
